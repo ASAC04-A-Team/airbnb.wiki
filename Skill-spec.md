@@ -1,0 +1,12 @@
+# FRONT
+- **React**
+- **Next JS**
+- [**Tailwindcss**](https://tailwindcss.com/)
+   - 가독성은 떨어지지만, class naming에 대한 고민이 필요 없다.
+   - CSS 파일을 따로 생성할 필요가 없다.
+   - CSS에 익숙하지 않은 상태라 도움이 될 것이라 판단.
+- [**Meterial**](https://mui.com/material-ui/react-modal/)
+   - Modal 구현 시 사용
+   - shadcn보다 문서화가 잘 되어 있어 구현에 용이하다고 판단
+- **Vercel**
+   - 배포 시 사용
