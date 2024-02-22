@@ -1,4 +1,4 @@
-### [🏠 Home](https://github.com/ASAC04-A-Team/airbnb/wiki)
+### [🏠 Home](https://github.com/ASAC04-A-Team/airbnb/wiki/%F0%9F%8F%A0Home)
 
 ### Planning
 - [🛠 skill spec](https://github.com/ASAC04-A-Team/airbnb/wiki/Skill-spec)
